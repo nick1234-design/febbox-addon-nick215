@@ -179,7 +179,7 @@ const [showToken, setShowToken] = useState(false);
     } finally {
       setValidating(false);
     }
-  }, [token]);
+  }, [token, token2]);
 
   const install = useCallback(async () => {
     const t = token.trim();
